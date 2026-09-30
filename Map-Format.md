@@ -1,6 +1,6 @@
 Maps are in the following format. If the parser discovers a token it doesn't understand, the map will fail to load. Please make sure you get it exact to avoid issues.  
 Note that none of the values on the first three lines are optional; even if you want it the same as vanilla you have to explicitly write the value in.  
-A few example maze configuration files can be found in the [maps directory](https://github.com/TheGiraffe3/templum-serpentis/tree/automatic-builds/data/maps).
+A few example maze configuration files can be found in the [maps directory](https://github.com/TheGiraffe3/templum-serpentis/tree/main/data/maps).
 
 Line 1 — a series of numbers defining (in order) collectible machetes, starting machetes, collectible gold, starting gold, whether the player starts with a key (0 if no, 1 if yes), and serpents to add. In vanilla, the default values for a random maze are 2,0,6,0,0,3. If you plan on building your own maze, you can set all values to 0 (unless you'd like the player to start with machetes in which case that value should be a different number)
 
